@@ -13969,3 +13969,11 @@ timestamp	country	city	num_unique
 2026-11-28T18:49:00	United States	Birmingham	1
 2026-11-28T19:00:00	India		1
 2026-11-28T21:51:00	China	Shanghai	1
+2026-11-29T01:02:00	China	Beijing	1
+2026-11-29T02:23:00	India		1
+2026-11-29T03:20:00	India	Delhi	1
+2026-11-29T03:21:00	India	Delhi	1
+2026-11-29T03:43:00	United States	Tallahassee	1
+2026-11-29T03:44:00	United States	Tallahassee	1
+2026-11-29T03:50:00	United States	Boardman	1
+2026-11-29T05:02:00	United States	The Dalles	1
