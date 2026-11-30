@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 184,
-    "lastVisit": "2026-11-20T05:43:00",
+    "visitors": 185,
+    "lastVisit": "2026-11-29T18:43:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5683171884034534
+    "normalized": 0.5689040663945213
   },
   {
     "city": "Ames",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 429,
-    "lastVisit": "2026-11-29T10:27:00",
+    "visitors": 430,
+    "lastVisit": "2026-11-29T21:45:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.66013763742476
+    "normalized": 0.6603905193124415
   },
   {
     "city": "Santa Clara",
@@ -1415,11 +1415,11 @@
   {
     "city": "San Francisco",
     "country": "United States",
-    "visitors": 112,
-    "lastVisit": "2026-10-19T07:53:00",
+    "visitors": 113,
+    "lastVisit": "2026-11-29T17:42:00",
     "lat": 37.77493,
     "lon": -122.41942,
-    "normalized": 0.5146499287877607
+    "normalized": 0.5156091033070477
   },
   {
     "city": "Oakland",
@@ -1676,11 +1676,11 @@
   {
     "city": "Verona",
     "country": "Italy",
-    "visitors": 3,
-    "lastVisit": "2024-03-01T00:00:00",
+    "visitors": 4,
+    "lastVisit": "2026-11-29T20:46:00",
     "lat": 45.43854,
     "lon": 10.9938,
-    "normalized": 0.150919772523245
+    "normalized": 0.1752124299478662
   },
   {
     "city": "Taranto",
@@ -5510,11 +5510,11 @@
   {
     "city": "Xiamen",
     "country": "China",
-    "visitors": 3,
-    "lastVisit": "2026-10-21T06:12:00",
+    "visitors": 4,
+    "lastVisit": "2026-11-29T15:34:00",
     "lat": 24.47979,
     "lon": 118.08187,
-    "normalized": 0.150919772523245
+    "normalized": 0.1752124299478662
   },
   {
     "city": "Aarau",
@@ -10433,11 +10433,11 @@
   {
     "city": "Bethesda",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-05-05T19:31:00",
+    "visitors": 4,
+    "lastVisit": "2026-11-29T16:55:00",
     "lat": 38.98067,
     "lon": -77.10026,
-    "normalized": 0.150919772523245
+    "normalized": 0.1752124299478662
   },
   {
     "city": "Perth",
@@ -12233,11 +12233,11 @@
   {
     "city": "Tallahassee",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-11-29T03:44:00",
+    "visitors": 4,
+    "lastVisit": "2026-11-29T17:50:00",
     "lat": 30.43826,
     "lon": -84.28073,
-    "normalized": 0.150919772523245
+    "normalized": 0.1752124299478662
   },
   {
     "city": "Front Royal",
