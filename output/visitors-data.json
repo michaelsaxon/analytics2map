@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 185,
-    "lastVisit": "2026-11-29T03:50:00",
+    "visitors": 186,
+    "lastVisit": "2026-11-29T09:42:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5689040663945213
+    "normalized": 0.5694877975715902
   },
   {
     "city": "Los Angeles",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 427,
-    "lastVisit": "2026-11-21T22:43:00",
+    "visitors": 429,
+    "lastVisit": "2026-11-29T10:27:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6596301045535586
+    "normalized": 0.66013763742476
   },
   {
     "city": "Santa Clara",
@@ -12994,5 +12994,14 @@
     "lat": -23.5475,
     "lon": -46.63611,
     "normalized": 0.0754598862616225
+  },
+  {
+    "city": "Grand Prairie",
+    "country": "United States",
+    "visitors": 2,
+    "lastVisit": "2026-11-29T11:18:00",
+    "lat": 32.74596,
+    "lon": -96.99778,
+    "normalized": 0.11960109003335524
   }
 ]
