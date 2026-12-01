@@ -1208,11 +1208,11 @@
   {
     "city": null,
     "country": "Italy",
-    "visitors": 31,
-    "lastVisit": "2026-07-14T05:35:00",
+    "visitors": 32,
+    "lastVisit": "2026-11-30T14:11:00",
     "lat": 41.89193,
     "lon": 12.51133,
-    "normalized": 0.37729943130811255
+    "normalized": 0.3806494065055864
   },
   {
     "city": null,
@@ -3386,11 +3386,11 @@
   {
     "city": "Tehran",
     "country": "Iran",
-    "visitors": 121,
-    "lastVisit": "2026-11-22T23:23:00",
+    "visitors": 122,
+    "lastVisit": "2026-11-30T06:08:00",
     "lat": 35.69439,
     "lon": 51.42151,
-    "normalized": 0.5229926512016758
+    "normalized": 0.5238813549425635
   },
   {
     "city": "Sabz",
@@ -8012,11 +8012,11 @@
   {
     "city": "The Dalles",
     "country": "United States",
-    "visitors": 20,
-    "lastVisit": "2026-11-29T05:02:00",
+    "visitors": 21,
+    "lastVisit": "2026-11-30T05:01:00",
     "lat": 45.59456,
     "lon": -121.17868,
-    "normalized": 0.3314437731478282
+    "normalized": 0.3365082027338537
   },
   {
     "city": "Meriden",
@@ -13002,6 +13002,33 @@
     "lastVisit": "2026-11-29T11:18:00",
     "lat": 32.74596,
     "lon": -96.99778,
+    "normalized": 0.11960109003335524
+  },
+  {
+    "city": "Napa",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-11-30T06:48:00",
+    "lat": 38.29714,
+    "lon": -122.28553,
+    "normalized": 0.0754598862616225
+  },
+  {
+    "city": "Nova Andradina",
+    "country": "Brazil",
+    "visitors": 1,
+    "lastVisit": "2026-11-30T08:34:00",
+    "lat": -22.23333,
+    "lon": -53.34306,
+    "normalized": 0.0754598862616225
+  },
+  {
+    "city": "Truth or Consequences",
+    "country": "United States",
+    "visitors": 2,
+    "lastVisit": "2026-11-30T08:49:00",
+    "lat": 37.13054,
+    "lon": -113.50829,
     "normalized": 0.11960109003335524
   }
 ]
