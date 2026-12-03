@@ -14027,3 +14027,21 @@ timestamp	country	city	num_unique
 2026-12-01T23:04:00	India	NULL	1
 2026-12-02T01:25:00	Brazil	Maranguape	1
 2026-12-02T01:54:00	China	Zhongshan	1
+2026-12-02T07:53:00	Iran	Tehran	1
+2026-12-02T07:54:00	Iran	Tehran	1
+2026-12-02T16:41:00	Brazil		1
+2026-12-02T17:48:00	Australia	Sale	1
+2026-12-02T18:51:00	Singapore	Singapore	1
+2026-12-02T20:05:00	United States	Ann Arbor	1
+2026-12-02T20:07:00	United States	Ann Arbor	1
+2026-12-02T20:38:00	United States	San Jose	1
+2026-12-02T20:59:00	Iran	Tehran	1
+2026-12-02T22:22:00	China		1
+2026-12-02T22:25:00	France	71118	1
+2026-12-02T22:25:00	Bangladesh		1
+2026-12-03T01:46:00	Brazil		1
+2026-12-03T03:19:00	Singapore	Singapore	1
+2026-12-03T04:54:00	United States	Ashburn	1
+2026-12-03T06:37:00	United States	Woodhaven	1
+2026-12-03T06:49:00	Switzerland	Zurich	1
+2026-12-03T06:51:00	Switzerland	Zurich	1
