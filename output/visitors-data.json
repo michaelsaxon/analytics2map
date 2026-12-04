@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 431,
-    "lastVisit": "2026-11-30T15:45:00",
+    "visitors": 440,
+    "lastVisit": "2026-12-03T21:32:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6606207032719233
+    "normalized": 0.66286535928933
   },
   {
     "city": "Santa Clara",
@@ -13074,6 +13074,33 @@
     "lastVisit": "2026-12-03T06:37:00",
     "lat": 40.68927,
     "lon": -73.85791,
+    "normalized": 0.07545736060099843
+  },
+  {
+    "city": "Presidente Prudente",
+    "country": "Brazil",
+    "visitors": 1,
+    "lastVisit": "2026-12-03T10:59:00",
+    "lat": -22.12556,
+    "lon": -51.38889,
+    "normalized": 0.07545736060099843
+  },
+  {
+    "city": "Folsom",
+    "country": "United States",
+    "visitors": 2,
+    "lastVisit": "2026-12-03T17:38:00",
+    "lat": 38.67796,
+    "lon": -121.17606,
+    "normalized": 0.11959708695597653
+  },
+  {
+    "city": "Ipojuca",
+    "country": "Brazil",
+    "visitors": 1,
+    "lastVisit": "2026-12-03T15:18:00",
+    "lat": -8.39889,
+    "lon": -35.06389,
     "normalized": 0.07545736060099843
   }
 ]
