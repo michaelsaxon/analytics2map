@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 187,
-    "lastVisit": "2026-12-03T23:21:00",
+    "visitors": 188,
+    "lastVisit": "2026-12-04T09:53:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5700366189225455
+    "normalized": 0.5706141244229765
   },
   {
     "city": "Ames",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 440,
-    "lastVisit": "2026-12-03T21:32:00",
+    "visitors": 448,
+    "lastVisit": "2026-12-04T14:21:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6628505725654102
+    "normalized": 0.6648076505616083
   },
   {
     "city": "Santa Clara",
@@ -146,11 +146,11 @@
   {
     "city": "Chicago",
     "country": "United States",
-    "visitors": 127,
-    "lastVisit": "2026-10-25T08:16:00",
+    "visitors": 128,
+    "lastVisit": "2026-12-04T13:02:00",
     "lat": 41.85003,
     "lon": -87.65005,
-    "normalized": 0.5281897414670963
+    "normalized": 0.5290369016298668
   },
   {
     "city": "Stanford",
@@ -13110,6 +13110,15 @@
     "lastVisit": "2026-12-04T05:17:00",
     "lat": 29.55217,
     "lon": -98.26973,
+    "normalized": 0.07545567735244232
+  },
+  {
+    "city": "Suginami City",
+    "country": "Japan",
+    "visitors": 1,
+    "lastVisit": "2026-12-04T09:55:00",
+    "lat": 35.6895,
+    "lon": 139.69171,
     "normalized": 0.07545567735244232
   }
 ]
