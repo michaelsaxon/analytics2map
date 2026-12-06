@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 188,
-    "lastVisit": "2026-12-05T12:05:00",
+    "visitors": 189,
+    "lastVisit": "2026-12-05T17:22:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5705823154789934
+    "normalized": 0.5711567414195937
   },
   {
     "city": "Los Angeles",
@@ -5600,11 +5600,11 @@
   {
     "city": "Lahore",
     "country": "Pakistan",
-    "visitors": 11,
-    "lastVisit": "2026-10-24T06:32:00",
+    "visitors": 12,
+    "lastVisit": "2026-12-05T16:52:00",
     "lat": 31.558,
     "lon": 74.35071,
-    "normalized": 0.2704906944023991
+    "normalized": 0.2792036203315523
   },
   {
     "city": "Karachi",
@@ -12692,11 +12692,11 @@
   {
     "city": "Goiania",
     "country": "Brazil",
-    "visitors": 2,
-    "lastVisit": "2026-10-29T20:01:00",
+    "visitors": 3,
+    "lastVisit": "2026-12-05T16:52:00",
     "lat": -16.67861,
     "lon": -49.25389,
-    "normalized": 0.11958775226674954
+    "normalized": 0.15090294213564956
   },
   {
     "city": "Xinyi District",
@@ -13146,6 +13146,15 @@
     "lastVisit": "2026-12-05T06:19:00",
     "lat": 12.91723,
     "lon": 74.85603,
+    "normalized": 0.07545147106782478
+  },
+  {
+    "city": "Waterbury",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-05T21:47:00",
+    "lat": 41.55815,
+    "lon": -73.0515,
     "normalized": 0.07545147106782478
   }
 ]
