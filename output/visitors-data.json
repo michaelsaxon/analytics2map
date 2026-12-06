@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 187,
-    "lastVisit": "2026-12-01T02:03:00",
+    "visitors": 188,
+    "lastVisit": "2026-12-05T12:05:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5700048421716669
+    "normalized": 0.5705823154789934
   },
   {
     "city": "Los Angeles",
@@ -2027,11 +2027,11 @@
   {
     "city": "Brussels",
     "country": "Belgium",
-    "visitors": 17,
-    "lastVisit": "2026-11-21T07:11:00",
+    "visitors": 18,
+    "lastVisit": "2026-12-05T10:05:00",
     "lat": 50.85045,
     "lon": 4.34878,
-    "normalized": 0.31462697560132385
+    "normalized": 0.32051237987880554
   },
   {
     "city": null,
@@ -5231,11 +5231,11 @@
   {
     "city": "Dubai",
     "country": "United Arab Emirates",
-    "visitors": 29,
-    "lastVisit": "2026-10-08T10:16:00",
+    "visitors": 30,
+    "lastVisit": "2026-12-05T14:48:00",
     "lat": 25.07725,
     "lon": 55.30927,
-    "normalized": 0.3702321138075377
+    "normalized": 0.3738013995774796
   },
   {
     "city": "Manajao",
@@ -7130,11 +7130,11 @@
   {
     "city": "Forest City",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-02-20T18:45:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-05T12:17:00",
     "lat": 37.13054,
     "lon": -113.50829,
-    "normalized": 0.15090294213564956
+    "normalized": 0.17519289047296333
   },
   {
     "city": "Shinagawa City",
@@ -9650,11 +9650,11 @@
   {
     "city": "Prineville",
     "country": "United States",
-    "visitors": 2,
-    "lastVisit": "2026-06-11T15:06:00",
+    "visitors": 3,
+    "lastVisit": "2026-12-05T12:17:00",
     "lat": 37.13054,
     "lon": -113.50829,
-    "normalized": 0.11958775226674954
+    "normalized": 0.15090294213564956
   },
   {
     "city": "Altoona",
