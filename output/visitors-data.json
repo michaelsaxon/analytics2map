@@ -5618,11 +5618,11 @@
   {
     "city": "Arlington",
     "country": "United States",
-    "visitors": 9,
-    "lastVisit": "2026-10-14T18:33:00",
+    "visitors": 10,
+    "lastVisit": "2026-12-06T05:17:00",
     "lat": 48.19871,
     "lon": -122.12514,
-    "normalized": 0.2506443615407882
+    "normalized": 0.26101920468473033
   },
   {
     "city": "Los Alamos",
