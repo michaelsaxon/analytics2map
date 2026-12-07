@@ -5609,11 +5609,11 @@
   {
     "city": "Karachi",
     "country": "Pakistan",
-    "visitors": 4,
-    "lastVisit": "2026-09-22T08:33:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-06T09:23:00",
     "lat": 24.8608,
     "lon": 67.0104,
-    "normalized": 0.17519289047296333
+    "normalized": 0.19503922333457432
   },
   {
     "city": "Arlington",
