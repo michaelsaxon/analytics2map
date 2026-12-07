@@ -3152,11 +3152,11 @@
   {
     "city": "Washington",
     "country": "United States",
-    "visitors": 43,
-    "lastVisit": "2026-12-01T12:14:00",
+    "visitors": 45,
+    "lastVisit": "2026-12-06T16:50:00",
     "lat": 37.13054,
     "lon": -113.50829,
-    "normalized": 0.41192214682037986
+    "normalized": 0.4167608751187734
   },
   {
     "city": "Halethorpe",
