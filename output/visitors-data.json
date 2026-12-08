@@ -29,20 +29,20 @@
   {
     "city": "Los Angeles",
     "country": "United States",
-    "visitors": 386,
-    "lastVisit": "2026-11-25T00:22:00",
+    "visitors": 387,
+    "lastVisit": "2026-12-07T23:32:00",
     "lat": 34.05223,
     "lon": -118.24368,
-    "normalized": 0.648587933780188
+    "normalized": 0.6488688429681229
   },
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 188,
-    "lastVisit": "2026-12-04T09:53:00",
+    "visitors": 189,
+    "lastVisit": "2026-12-08T06:34:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5705759560699056
+    "normalized": 0.5711503756082578
   },
   {
     "city": "Ames",
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1231,
-    "lastVisit": "2026-12-07T22:25:00",
+    "visitors": 1232,
+    "lastVisit": "2026-12-08T02:06:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7746355138602974
+    "normalized": 0.7747238321206509
   },
   {
     "city": "Sylhet",
@@ -13156,5 +13156,14 @@
     "lat": 41.55815,
     "lon": -73.0515,
     "normalized": 0.07545063012558423
+  },
+  {
+    "city": "Compiegne",
+    "country": "France",
+    "visitors": 2,
+    "lastVisit": "2026-12-08T02:49:00",
+    "lat": 49.41794,
+    "lon": 2.82606,
+    "normalized": 0.119586419404833
   }
 ]

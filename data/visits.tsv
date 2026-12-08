@@ -14110,3 +14110,8 @@ timestamp	country	city	num_unique
 2026-12-07T22:19:00	Singapore	Singapore	1
 2026-12-07T22:25:00	Singapore	Singapore	1
 2026-12-07T22:52:00	Germany		1
+2026-12-07T23:32:00	United States	Los Angeles	1
+2026-12-08T02:06:00	Singapore	Singapore	1
+2026-12-08T02:48:00	France	Compiegne	1
+2026-12-08T02:49:00	France	Compiegne	1
+2026-12-08T06:34:00	United States	Ashburn	1
