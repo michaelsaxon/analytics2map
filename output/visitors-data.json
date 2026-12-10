@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 189,
-    "lastVisit": "2026-12-08T06:34:00",
+    "visitors": 191,
+    "lastVisit": "2026-12-09T19:23:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5711312829351864
+    "normalized": 0.5722710693826966
   },
   {
     "city": "Ames",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 452,
-    "lastVisit": "2026-12-08T20:15:00",
+    "visitors": 454,
+    "lastVisit": "2026-12-09T20:55:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6657063638135894
+    "normalized": 0.6661858738892885
   },
   {
     "city": "Santa Clara",
@@ -1415,11 +1415,11 @@
   {
     "city": "San Francisco",
     "country": "United States",
-    "visitors": 113,
-    "lastVisit": "2026-11-29T17:42:00",
+    "visitors": 114,
+    "lastVisit": "2026-12-09T12:31:00",
     "lat": 37.77493,
     "lon": -122.41942,
-    "normalized": 0.5155286232474622
+    "normalized": 0.5164792721823062
   },
   {
     "city": "Oakland",
@@ -2954,11 +2954,11 @@
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
-    "visitors": 19,
-    "lastVisit": "2026-11-27T15:09:00",
+    "visitors": 20,
+    "lastVisit": "2026-12-09T11:35:00",
     "lat": 50.11552,
     "lon": 8.68417,
-    "normalized": 0.3260812973592362
+    "normalized": 0.3313920389669514
   },
   {
     "city": "Taito",
@@ -13209,6 +13209,33 @@
     "lastVisit": "2026-12-09T00:43:00",
     "lat": 49.66926,
     "lon": 32.03637,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Puteaux",
+    "country": "France",
+    "visitors": 1,
+    "lastVisit": "2026-12-09T16:45:00",
+    "lat": 48.88341,
+    "lon": 2.23894,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "visitors": 1,
+    "lastVisit": "2026-12-09T16:45:00",
+    "lat": 50.45466,
+    "lon": 30.5238,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Banguntapan",
+    "country": "Indonesia",
+    "visitors": 1,
+    "lastVisit": "2026-12-09T23:42:00",
+    "lat": -6.21462,
+    "lon": 106.84513,
     "normalized": 0.07544810792779617
   }
 ]
