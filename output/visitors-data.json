@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 191,
-    "lastVisit": "2026-12-09T19:23:00",
+    "visitors": 192,
+    "lastVisit": "2026-12-10T06:52:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5722710693826966
+    "normalized": 0.5728365179849577
   },
   {
     "city": "Ames",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 454,
-    "lastVisit": "2026-12-09T20:55:00",
+    "visitors": 455,
+    "lastVisit": "2026-12-10T20:03:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6661858738892885
+    "normalized": 0.6664248391030545
   },
   {
     "city": "Santa Clara",
@@ -443,11 +443,11 @@
   {
     "city": "Atlanta",
     "country": "United States",
-    "visitors": 91,
-    "lastVisit": "2026-11-21T17:47:00",
+    "visitors": 92,
+    "lastVisit": "2026-12-10T15:47:00",
     "lat": 33.749,
     "lon": -84.38798,
-    "normalized": 0.4921904065342546
+    "normalized": 0.4933671597374781
   },
   {
     "city": "Manhattan",
@@ -902,11 +902,11 @@
   {
     "city": "Irvine",
     "country": "United States",
-    "visitors": 31,
-    "lastVisit": "2026-10-24T10:36:00",
+    "visitors": 32,
+    "lastVisit": "2026-12-10T16:55:00",
     "lat": 33.66946,
     "lon": -117.82311,
-    "normalized": 0.37724053963898085
+    "normalized": 0.3805899919476969
   },
   {
     "city": "Durham",
@@ -1415,11 +1415,11 @@
   {
     "city": "San Francisco",
     "country": "United States",
-    "visitors": 114,
-    "lastVisit": "2026-12-09T12:31:00",
+    "visitors": 115,
+    "lastVisit": "2026-12-10T12:37:00",
     "lat": 37.77493,
     "lon": -122.41942,
-    "normalized": 0.5164792721823062
+    "normalized": 0.51742169028716
   },
   {
     "city": "Oakland",
@@ -4250,11 +4250,11 @@
   {
     "city": "Boston",
     "country": "United States",
-    "visitors": 46,
-    "lastVisit": "2026-12-09T10:15:00",
+    "visitors": 47,
+    "lastVisit": "2026-12-10T15:36:00",
     "lat": 42.35843,
     "lon": -71.05977,
-    "normalized": 0.41908321917590774
+    "normalized": 0.4213748535271042
   },
   {
     "city": "Hoodsport",
@@ -6590,11 +6590,11 @@
   {
     "city": "Concord",
     "country": "United States",
-    "visitors": 12,
-    "lastVisit": "2026-10-26T15:47:00",
+    "visitors": 13,
+    "lastVisit": "2026-12-10T10:29:00",
     "lat": 37.97798,
     "lon": -122.03107,
-    "normalized": 0.27919117523461273
+    "normalized": 0.2872577250788281
   },
   {
     "city": "Lanzhou",
@@ -13236,6 +13236,15 @@
     "lastVisit": "2026-12-09T23:42:00",
     "lat": -6.21462,
     "lon": 106.84513,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Nizamabad",
+    "country": "India",
+    "visitors": 1,
+    "lastVisit": "2026-12-10T07:47:00",
+    "lat": 18.67154,
+    "lon": 78.0988,
     "normalized": 0.07544810792779617
   }
 ]
