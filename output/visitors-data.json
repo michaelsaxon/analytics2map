@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 192,
-    "lastVisit": "2026-12-10T06:52:00",
+    "visitors": 193,
+    "lastVisit": "2026-12-11T04:17:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5728365179849577
+    "normalized": 0.5733990443591785
   },
   {
     "city": "Ames",
@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 455,
-    "lastVisit": "2026-12-10T20:03:00",
+    "visitors": 456,
+    "lastVisit": "2026-12-11T00:46:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6664248391030545
+    "normalized": 0.666663280843863
   },
   {
     "city": "Santa Clara",
@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 380,
-    "lastVisit": "2026-12-08T20:14:00",
+    "visitors": 384,
+    "lastVisit": "2026-12-11T10:16:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6468654583368423
+    "normalized": 0.6480022687864532
   },
   {
     "city": "Lompoc",
@@ -281,11 +281,11 @@
   {
     "city": "Shanghai",
     "country": "China",
-    "visitors": 72,
-    "lastVisit": "2026-11-28T21:51:00",
+    "visitors": 73,
+    "lastVisit": "2026-12-11T11:07:00",
     "lat": 31.22222,
     "lon": 121.45806,
-    "normalized": 0.46701055137250286
+    "normalized": 0.46849150770259024
   },
   {
     "city": null,
@@ -605,11 +605,11 @@
   {
     "city": null,
     "country": "Hong Kong",
-    "visitors": 184,
-    "lastVisit": "2026-12-01T02:57:00",
+    "visitors": 185,
+    "lastVisit": "2026-12-11T08:31:00",
     "lat": 22.27832,
     "lon": 114.17469,
-    "normalized": 0.5682284812784378
+    "normalized": 0.5688152676652742
   },
   {
     "city": "Recife",
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1234,
-    "lastVisit": "2026-12-09T08:27:00",
+    "visitors": 1235,
+    "lastVisit": "2026-12-11T06:45:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7748743502420031
+    "normalized": 0.7749624511056973
   },
   {
     "city": "Sylhet",
@@ -3197,11 +3197,11 @@
   {
     "city": "Tabriz",
     "country": "Iran",
-    "visitors": 20,
-    "lastVisit": "2026-11-03T03:52:00",
+    "visitors": 21,
+    "lastVisit": "2026-12-11T00:37:00",
     "lat": 38.08,
     "lon": 46.2919,
-    "normalized": 0.3313920389669514
+    "normalized": 0.3364556780595736
   },
   {
     "city": "Victoria",
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 1,
-    "lastVisit": "2026-12-09T16:45:00",
+    "visitors": 2,
+    "lastVisit": "2026-12-11T06:00:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.07544810792779617
+    "normalized": 0.11958242181591952
   },
   {
     "city": "Kyiv",
@@ -13245,6 +13245,24 @@
     "lastVisit": "2026-12-10T07:47:00",
     "lat": 18.67154,
     "lon": 78.0988,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Nappanee",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-10T21:09:00",
+    "lat": 37.13054,
+    "lon": -113.50829,
+    "normalized": 0.07544810792779617
+  },
+  {
+    "city": "Northfield",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-11T08:16:00",
+    "lat": 44.4583,
+    "lon": -93.1616,
     "normalized": 0.07544810792779617
   }
 ]
