@@ -209,11 +209,11 @@
   {
     "city": "Delhi",
     "country": "India",
-    "visitors": 32,
-    "lastVisit": "2026-11-29T03:21:00",
+    "visitors": 34,
+    "lastVisit": "2026-12-15T02:51:00",
     "lat": 28.65195,
     "lon": 77.23149,
-    "normalized": 0.3805349140426296
+    "normalized": 0.38693869387860436
   },
   {
     "city": null,
@@ -416,11 +416,11 @@
   {
     "city": null,
     "country": "Japan",
-    "visitors": 210,
-    "lastVisit": "2026-11-28T06:32:00",
+    "visitors": 211,
+    "lastVisit": "2026-12-15T14:24:00",
     "lat": 35.6895,
     "lon": 139.69171,
-    "normalized": 0.5824580210364253
+    "normalized": 0.5829725981600126
   },
   {
     "city": null,
@@ -2720,11 +2720,11 @@
   {
     "city": "Mexico City",
     "country": "Mexico",
-    "visitors": 4,
-    "lastVisit": "2025-12-05T08:08:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-15T15:11:00",
     "lat": 19.42847,
     "lon": -99.12766,
-    "normalized": 0.17515972921511183
+    "normalized": 0.19500230547815506
   },
   {
     "city": "Medell\u00edn",
@@ -3350,11 +3350,11 @@
   {
     "city": "Redmond",
     "country": "United States",
-    "visitors": 27,
-    "lastVisit": "2026-10-15T14:59:00",
+    "visitors": 29,
+    "lastVisit": "2026-12-14T22:23:00",
     "lat": 47.67399,
     "lon": -122.12151,
-    "normalized": 0.3626533432463564
+    "normalized": 0.3701620346932669
   },
   {
     "city": "Everett",
@@ -6743,11 +6743,11 @@
   {
     "city": "Fairfax",
     "country": "United States",
-    "visitors": 4,
-    "lastVisit": "2026-05-08T08:23:00",
+    "visitors": 6,
+    "lastVisit": "2026-12-15T12:07:00",
     "lat": 38.84622,
     "lon": -77.30637,
-    "normalized": 0.17515972921511183
+    "normalized": 0.21177896466349255
   },
   {
     "city": "East Brunswick",
@@ -10631,11 +10631,11 @@
   {
     "city": "Memphis",
     "country": "United States",
-    "visitors": 1,
-    "lastVisit": "2026-04-24T23:51:00",
+    "visitors": 2,
+    "lastVisit": "2026-12-15T15:16:00",
     "lat": 35.14953,
     "lon": -90.04898,
-    "normalized": 0.07543718929143191
+    "normalized": 0.11956511618672315
   },
   {
     "city": "Baker",
@@ -13290,6 +13290,33 @@
     "lastVisit": "2026-12-14T15:11:00",
     "lat": -30.03283,
     "lon": -51.23019,
+    "normalized": 0.07543718929143191
+  },
+  {
+    "city": "Yuma",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-14T23:51:00",
+    "lat": 32.72532,
+    "lon": -114.6244,
+    "normalized": 0.07543718929143191
+  },
+  {
+    "city": "Covington",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-15T05:43:00",
+    "lat": 47.35818,
+    "lon": -122.12216,
+    "normalized": 0.07543718929143191
+  },
+  {
+    "city": "Deltona",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-15T14:32:00",
+    "lat": 28.90054,
+    "lon": -81.26367,
     "normalized": 0.07543718929143191
   }
 ]
