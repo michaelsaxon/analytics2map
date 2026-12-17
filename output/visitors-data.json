@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 386,
-    "lastVisit": "2026-12-11T17:41:00",
+    "visitors": 387,
+    "lastVisit": "2026-12-16T12:31:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6484651802128011
+    "normalized": 0.6487460362350769
   },
   {
     "city": "Lompoc",
@@ -479,11 +479,11 @@
   {
     "city": "San Diego",
     "country": "United States",
-    "visitors": 168,
-    "lastVisit": "2026-12-09T02:06:00",
+    "visitors": 169,
+    "lastVisit": "2026-12-16T15:03:00",
     "lat": 32.71571,
     "lon": -117.16472,
-    "normalized": 0.5582953324118449
+    "normalized": 0.5589374088950618
   },
   {
     "city": "Rowland Heights",
@@ -650,11 +650,11 @@
   {
     "city": "Auburn",
     "country": "United States",
-    "visitors": 14,
-    "lastVisit": "2026-12-12T22:25:00",
+    "visitors": 15,
+    "lastVisit": "2026-12-16T11:37:00",
     "lat": 47.30732,
     "lon": -122.22845,
-    "normalized": 0.29472156688282564
+    "normalized": 0.3017454005127279
   },
   {
     "city": "Ann Arbor",
@@ -13327,5 +13327,14 @@
     "lat": 38.53575,
     "lon": 68.77905,
     "normalized": 0.11956378614444003
+  },
+  {
+    "city": "Kildare",
+    "country": "Ireland",
+    "visitors": 1,
+    "lastVisit": "2026-12-16T14:12:00",
+    "lat": 53.33306,
+    "lon": -6.24889,
+    "normalized": 0.07543635012818198
   }
 ]
