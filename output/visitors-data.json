@@ -569,11 +569,11 @@
   {
     "city": "Tianjin",
     "country": "China",
-    "visitors": 6,
-    "lastVisit": "2026-11-18T02:59:00",
+    "visitors": 7,
+    "lastVisit": "2026-12-17T18:33:00",
     "lat": 39.14222,
     "lon": 117.17667,
-    "normalized": 0.21176248001427006
+    "normalized": 0.2262939520227057
   },
   {
     "city": "Taizhou",
