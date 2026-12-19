@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 395,
-    "lastVisit": "2026-12-18T23:02:00",
+    "visitors": 396,
+    "lastVisit": "2026-12-19T00:07:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6508731105988753
+    "normalized": 0.6511475519130592
   },
   {
     "city": "Lompoc",
@@ -380,11 +380,11 @@
   {
     "city": null,
     "country": "Vietnam",
-    "visitors": 15,
-    "lastVisit": "2026-11-26T01:11:00",
+    "visitors": 16,
+    "lastVisit": "2026-12-19T01:43:00",
     "lat": 21.0245,
     "lon": 105.84117,
-    "normalized": 0.30170180200195307
+    "normalized": 0.3082987262053126
   },
   {
     "city": null,
