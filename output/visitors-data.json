@@ -56,11 +56,11 @@
   {
     "city": "Austin",
     "country": "United States",
-    "visitors": 51,
-    "lastVisit": "2026-09-26T20:09:00",
+    "visitors": 52,
+    "lastVisit": "2026-12-20T10:30:00",
     "lat": 43.66663,
     "lon": -92.97464,
-    "normalized": 0.4299343633361551
+    "normalized": 0.43200699518594865
   },
   {
     "city": "Seattle",
