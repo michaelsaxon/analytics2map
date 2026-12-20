@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 195,
-    "lastVisit": "2026-12-20T02:49:00",
+    "visitors": 196,
+    "lastVisit": "2026-12-20T03:53:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.574311034006832
+    "normalized": 0.5748647750601563
   },
   {
     "city": "Ames",
@@ -4565,11 +4565,11 @@
   {
     "city": "Johannesburg",
     "country": "South Africa",
-    "visitors": 2,
-    "lastVisit": "2025-05-01T00:00:00",
+    "visitors": 3,
+    "lastVisit": "2026-12-20T07:26:00",
     "lat": -26.20227,
     "lon": 28.04363,
-    "normalized": 0.11953987365056186
+    "normalized": 0.15084252604862428
   },
   {
     "city": null,
@@ -11324,11 +11324,11 @@
   {
     "city": "Ajmer",
     "country": "India",
-    "visitors": 2,
-    "lastVisit": "2026-06-29T05:50:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-20T06:33:00",
     "lat": 26.4521,
     "lon": 74.63867,
-    "normalized": 0.11953987365056186
+    "normalized": 0.194961136674874
   },
   {
     "city": "Mikkeli",
