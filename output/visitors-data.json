@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 195,
-    "lastVisit": "2026-12-18T09:49:00",
+    "visitors": 196,
+    "lastVisit": "2026-12-20T02:25:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.574311034006832
+    "normalized": 0.5748647750601563
   },
   {
     "city": "Los Angeles",
@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 194,
-    "lastVisit": "2026-12-17T12:25:00",
+    "visitors": 195,
+    "lastVisit": "2026-12-20T02:49:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5737544605061324
+    "normalized": 0.574311034006832
   },
   {
     "city": "Ames",
@@ -5951,11 +5951,11 @@
   {
     "city": "Bangkok",
     "country": "Thailand",
-    "visitors": 3,
-    "lastVisit": "2026-06-04T06:31:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-19T21:20:00",
     "lat": 13.75398,
     "lon": 100.50144,
-    "normalized": 0.15084252604862428
+    "normalized": 0.17512274956803975
   },
   {
     "city": "Wiphawadi",
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 3,
-    "lastVisit": "2026-12-17T01:20:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-19T21:01:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.15084252604862428
+    "normalized": 0.17512274956803975
   },
   {
     "city": "Kyiv",
@@ -13353,6 +13353,15 @@
     "lastVisit": "2026-12-18T00:20:00",
     "lat": -13.96692,
     "lon": 33.78725,
+    "normalized": 0.07542126302431214
+  },
+  {
+    "city": "Kampala",
+    "country": "Uganda",
+    "visitors": 1,
+    "lastVisit": "2026-12-20T02:01:00",
+    "lat": 0.31628,
+    "lon": 32.58219,
     "normalized": 0.07542126302431214
   }
 ]
