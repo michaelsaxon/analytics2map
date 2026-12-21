@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 196,
-    "lastVisit": "2026-12-20T02:25:00",
+    "visitors": 197,
+    "lastVisit": "2026-12-21T01:38:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5748647750601563
+    "normalized": 0.5754157123493013
   },
   {
     "city": "Los Angeles",
@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 397,
-    "lastVisit": "2026-12-19T12:38:00",
+    "visitors": 398,
+    "lastVisit": "2026-12-21T01:41:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6513851371482726
+    "normalized": 0.6516581859293067
   },
   {
     "city": "Lompoc",
@@ -3026,11 +3026,11 @@
   {
     "city": "Chengdu",
     "country": "China",
-    "visitors": 7,
-    "lastVisit": "2026-10-25T04:06:00",
+    "visitors": 8,
+    "lastVisit": "2026-12-20T20:02:00",
     "lat": 30.66667,
     "lon": 104.06667,
-    "normalized": 0.2262637890729364
+    "normalized": 0.23907974730112372
   },
   {
     "city": "Boxtel",
@@ -5303,11 +5303,11 @@
   {
     "city": "Cleveland",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-10-12T11:33:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-20T23:35:00",
     "lat": 41.4995,
     "lon": -81.69541,
-    "normalized": 0.15084252604862428
+    "normalized": 0.17512274956803975
   },
   {
     "city": "Bhatkal",
