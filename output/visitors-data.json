@@ -1964,11 +1964,11 @@
   {
     "city": "Seoul",
     "country": "South Korea",
-    "visitors": 67,
-    "lastVisit": "2026-11-22T05:56:00",
+    "visitors": 68,
+    "lastVisit": "2026-12-21T06:20:00",
     "lat": 37.566,
     "lon": 126.9784,
-    "normalized": 0.4591241361006684
+    "normalized": 0.4607126297451098
   },
   {
     "city": "Seongnam-si",
@@ -2090,11 +2090,11 @@
   {
     "city": "Mesa",
     "country": "United States",
-    "visitors": 39,
-    "lastVisit": "2026-11-26T13:54:00",
+    "visitors": 40,
+    "lastVisit": "2026-12-21T08:50:00",
     "lat": 33.42227,
     "lon": -111.82264,
-    "normalized": 0.4013865386409762
+    "normalized": 0.4040733389067313
   },
   {
     "city": "St Louis",
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 4,
-    "lastVisit": "2026-12-19T21:01:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-21T03:39:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.17512274956803975
+    "normalized": 0.194961136674874
   },
   {
     "city": "Kyiv",
@@ -13371,6 +13371,15 @@
     "lastVisit": "2026-12-20T14:12:00",
     "lat": 45.41117,
     "lon": -75.69812,
+    "normalized": 0.07542126302431214
+  },
+  {
+    "city": "Jerusalem",
+    "country": "Israel",
+    "visitors": 1,
+    "lastVisit": "2026-12-21T03:29:00",
+    "lat": 31.76904,
+    "lon": 35.21633,
     "normalized": 0.07542126302431214
   }
 ]
