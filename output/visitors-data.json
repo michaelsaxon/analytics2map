@@ -13363,5 +13363,14 @@
     "lat": 0.31628,
     "lon": 32.58219,
     "normalized": 0.07542126302431214
+  },
+  {
+    "city": "Mercier",
+    "country": "Canada",
+    "visitors": 1,
+    "lastVisit": "2026-12-20T14:12:00",
+    "lat": 45.41117,
+    "lon": -75.69812,
+    "normalized": 0.07542126302431214
   }
 ]
