@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 197,
-    "lastVisit": "2026-12-21T01:38:00",
+    "visitors": 198,
+    "lastVisit": "2026-12-22T00:40:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5753710188214
+    "normalized": 0.5759191380193914
   },
   {
     "city": "Los Angeles",
@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 399,
-    "lastVisit": "2026-12-21T18:28:00",
+    "visitors": 402,
+    "lastVisit": "2026-12-22T02:05:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6518799146663106
+    "normalized": 0.6526928805709138
   },
   {
     "city": "Lompoc",
