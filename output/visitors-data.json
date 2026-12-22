@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 402,
-    "lastVisit": "2026-12-22T02:05:00",
+    "visitors": 403,
+    "lastVisit": "2026-12-22T09:20:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6526928805709138
+    "normalized": 0.6529625248989951
   },
   {
     "city": "Lompoc",
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1239,
-    "lastVisit": "2026-12-17T11:23:00",
+    "visitors": 1240,
+    "lastVisit": "2026-12-22T08:27:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.774978083084599
+    "normalized": 0.7750657908125991
   },
   {
     "city": "Sylhet",
@@ -7202,11 +7202,11 @@
   {
     "city": "Waukesha",
     "country": "United States",
-    "visitors": 5,
-    "lastVisit": "2026-12-18T20:29:00",
+    "visitors": 6,
+    "lastVisit": "2026-12-22T10:13:00",
     "lat": 43.01168,
     "lon": -88.23148,
-    "normalized": 0.1949459937081203
+    "normalized": 0.211717808215485
   },
   {
     "city": "Inhumas",
@@ -12926,11 +12926,11 @@
   {
     "city": "Dar es Salaam",
     "country": "Tanzania",
-    "visitors": 1,
-    "lastVisit": "2026-11-26T02:46:00",
+    "visitors": 2,
+    "lastVisit": "2026-12-22T07:47:00",
     "lat": -6.82349,
     "lon": 39.26951,
-    "normalized": 0.07541540492511362
+    "normalized": 0.1195305887830067
   },
   {
     "city": "Jose Bonifacio",
@@ -13178,11 +13178,11 @@
   {
     "city": "Mobile",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-12-14T21:20:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-22T08:17:00",
     "lat": 30.69436,
     "lon": -88.04305,
-    "normalized": 0.15083080985022723
+    "normalized": 0.17510914748292808
   },
   {
     "city": "Bay Minette",
