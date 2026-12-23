@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 196,
-    "lastVisit": "2026-12-20T03:53:00",
+    "visitors": 197,
+    "lastVisit": "2026-12-23T11:50:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5748137488152192
+    "normalized": 0.5753646372019748
   },
   {
     "city": "Ames",
@@ -767,11 +767,11 @@
   {
     "city": "Ho Chi Minh City",
     "country": "Vietnam",
-    "visitors": 8,
-    "lastVisit": "2026-11-23T08:46:00",
+    "visitors": 9,
+    "lastVisit": "2026-12-23T10:16:00",
     "lat": 10.82302,
     "lon": 106.62965,
-    "normalized": 0.239058526063931
+    "normalized": 0.25052177376209356
   },
   {
     "city": "Hanoi",
@@ -7202,11 +7202,11 @@
   {
     "city": "Waukesha",
     "country": "United States",
-    "visitors": 6,
-    "lastVisit": "2026-12-22T10:13:00",
+    "visitors": 7,
+    "lastVisit": "2026-12-23T09:39:00",
     "lat": 43.01168,
     "lon": -88.23148,
-    "normalized": 0.21171545998724034
+    "normalized": 0.2262437054080077
   },
   {
     "city": "Inhumas",
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 7,
-    "lastVisit": "2026-12-23T05:13:00",
+    "visitors": 8,
+    "lastVisit": "2026-12-23T12:07:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.2262437054080077
+    "normalized": 0.239058526063931
   },
   {
     "city": "Kyiv",
@@ -13407,6 +13407,15 @@
     "lastVisit": "2026-12-23T04:45:00",
     "lat": 43.88,
     "lon": 125.32278,
+    "normalized": 0.0754145684693359
+  },
+  {
+    "city": "Maracaibo",
+    "country": "Venezuela",
+    "visitors": 1,
+    "lastVisit": "2026-12-23T09:44:00",
+    "lat": 10.64232,
+    "lon": -71.61089,
     "normalized": 0.0754145684693359
   }
 ]
