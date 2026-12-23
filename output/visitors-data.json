@@ -290,11 +290,11 @@
   {
     "city": null,
     "country": "China",
-    "visitors": 407,
-    "lastVisit": "2026-12-21T14:54:00",
+    "visitors": 408,
+    "lastVisit": "2026-12-23T04:46:00",
     "lat": 39.9075,
     "lon": 116.39723,
-    "normalized": 0.6540272147473132
+    "normalized": 0.6542935556978019
   },
   {
     "city": null,
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 6,
-    "lastVisit": "2026-12-21T11:44:00",
+    "visitors": 7,
+    "lastVisit": "2026-12-23T05:13:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.21171545998724034
+    "normalized": 0.2262437054080077
   },
   {
     "city": "Kyiv",
@@ -13398,6 +13398,15 @@
     "lastVisit": "2026-12-22T23:39:00",
     "lat": 28.0653,
     "lon": -81.78869,
+    "normalized": 0.0754145684693359
+  },
+  {
+    "city": "Changchun",
+    "country": "China",
+    "visitors": 1,
+    "lastVisit": "2026-12-23T04:45:00",
+    "lat": 43.88,
+    "lon": 125.32278,
     "normalized": 0.0754145684693359
   }
 ]
