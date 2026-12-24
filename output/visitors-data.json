@@ -506,11 +506,11 @@
   {
     "city": "Phoenix",
     "country": "United States",
-    "visitors": 59,
-    "lastVisit": "2026-09-22T10:21:00",
+    "visitors": 60,
+    "lastVisit": "2026-12-23T18:58:00",
     "lat": 33.44838,
     "lon": -112.07404,
-    "normalized": 0.4454656052633949
+    "normalized": 0.4472639970172832
   },
   {
     "city": "Mocksville",
@@ -13416,6 +13416,24 @@
     "lastVisit": "2026-12-23T09:44:00",
     "lat": 10.64232,
     "lon": -71.61089,
+    "normalized": 0.0754145684693359
+  },
+  {
+    "city": "Port Orchard",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-23T13:48:00",
+    "lat": 37.13054,
+    "lon": -113.50829,
+    "normalized": 0.0754145684693359
+  },
+  {
+    "city": "Pendlebury",
+    "country": "United Kingdom",
+    "visitors": 1,
+    "lastVisit": "2026-12-23T14:03:00",
+    "lat": 51.50853,
+    "lon": -0.12574,
     "normalized": 0.0754145684693359
   }
 ]
