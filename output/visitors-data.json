@@ -65,11 +65,11 @@
   {
     "city": "Seattle",
     "country": "United States",
-    "visitors": 466,
-    "lastVisit": "2026-12-22T23:16:00",
+    "visitors": 467,
+    "lastVisit": "2026-12-24T07:48:00",
     "lat": 47.60621,
     "lon": -122.33207,
-    "normalized": 0.6687145834865253
+    "normalized": 0.6689473087460434
   },
   {
     "city": "Santa Clara",
