@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1243,
-    "lastVisit": "2026-12-25T00:32:00",
+    "visitors": 1245,
+    "lastVisit": "2026-12-25T06:39:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7752855041914666
+    "normalized": 0.7754602759534472
   },
   {
     "city": "Sylhet",
@@ -3197,11 +3197,11 @@
   {
     "city": "Tabriz",
     "country": "Iran",
-    "visitors": 21,
-    "lastVisit": "2026-12-11T00:37:00",
+    "visitors": 22,
+    "lastVisit": "2026-12-25T07:41:00",
     "lat": 38.08,
     "lon": 46.2919,
-    "normalized": 0.33629119529708806
+    "normalized": 0.34112734251718424
   },
   {
     "city": "Victoria",
