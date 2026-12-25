@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 201,
-    "lastVisit": "2026-12-24T12:29:00",
+    "visitors": 202,
+    "lastVisit": "2026-12-24T18:33:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5775215017223216
+    "normalized": 0.5780587699973171
   },
   {
     "city": "Los Angeles",
@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 410,
-    "lastVisit": "2026-12-24T01:05:00",
+    "visitors": 412,
+    "lastVisit": "2026-12-24T18:07:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6548025061345979
+    "normalized": 0.655330646028954
   },
   {
     "city": "Lompoc",
@@ -9002,11 +9002,11 @@
   {
     "city": "North Charleston",
     "country": "United States",
-    "visitors": 10,
-    "lastVisit": "2026-10-27T20:46:00",
+    "visitors": 11,
+    "lastVisit": "2026-12-24T13:48:00",
     "lat": 32.85462,
     "lon": -79.97481,
-    "normalized": 0.2608828638384896
+    "normalized": 0.27034940621550263
   },
   {
     "city": "Zhubei City",
