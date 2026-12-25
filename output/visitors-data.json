@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1245,
-    "lastVisit": "2026-12-25T06:39:00",
+    "visitors": 1246,
+    "lastVisit": "2026-12-25T09:15:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7754602759534472
+    "normalized": 0.7755475566628507
   },
   {
     "city": "Sylhet",
@@ -5141,11 +5141,11 @@
   {
     "city": "Potsdam",
     "country": "Germany",
-    "visitors": 9,
-    "lastVisit": "2025-11-21T03:31:00",
+    "visitors": 10,
+    "lastVisit": "2026-12-25T10:37:00",
     "lat": 52.39886,
     "lon": 13.06566,
-    "normalized": 0.25051066262610866
+    "normalized": 0.26087997161296955
   },
   {
     "city": "Zubri",
@@ -13232,11 +13232,11 @@
   {
     "city": "Banguntapan",
     "country": "Indonesia",
-    "visitors": 1,
-    "lastVisit": "2026-12-09T23:42:00",
+    "visitors": 2,
+    "lastVisit": "2026-12-25T09:16:00",
     "lat": -6.21462,
     "lon": 106.84513,
-    "normalized": 0.07541122368411854
+    "normalized": 0.11952396167282302
   },
   {
     "city": "Nizamabad",
