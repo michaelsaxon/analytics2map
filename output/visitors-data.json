@@ -3386,11 +3386,11 @@
   {
     "city": "Tehran",
     "country": "Iran",
-    "visitors": 127,
-    "lastVisit": "2026-12-26T00:03:00",
+    "visitors": 128,
+    "lastVisit": "2026-12-26T07:46:00",
     "lat": 35.69439,
     "lon": 51.42151,
-    "normalized": 0.5278551639087691
+    "normalized": 0.5287017874447245
   },
   {
     "city": "Sabz",
