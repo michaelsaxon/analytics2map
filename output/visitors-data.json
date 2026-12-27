@@ -20,11 +20,11 @@
   {
     "city": "Boardman",
     "country": "United States",
-    "visitors": 204,
-    "lastVisit": "2026-12-25T20:52:00",
+    "visitors": 205,
+    "lastVisit": "2026-12-26T19:50:00",
     "lat": 41.02423,
     "lon": -80.66285,
-    "normalized": 0.5790869017171151
+    "normalized": 0.5796162914231854
   },
   {
     "city": "Los Angeles",
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1246,
-    "lastVisit": "2026-12-25T09:15:00",
+    "visitors": 1247,
+    "lastVisit": "2026-12-26T21:32:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7755045824195574
+    "normalized": 0.77559178833198
   },
   {
     "city": "Sylhet",
@@ -10685,11 +10685,11 @@
   {
     "city": "Bakersfield",
     "country": "United States",
-    "visitors": 3,
-    "lastVisit": "2026-12-19T15:17:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-26T18:46:00",
     "lat": 35.37329,
     "lon": -119.01871,
-    "normalized": 0.15081409007216723
+    "normalized": 0.17508973642171916
   },
   {
     "city": "Wolcott",
@@ -13452,6 +13452,15 @@
     "lastVisit": "2026-12-25T15:22:00",
     "lat": 21.30694,
     "lon": -157.85833,
+    "normalized": 0.07540704503608361
+  },
+  {
+    "city": "McKinney",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-26T18:51:00",
+    "lat": 33.19762,
+    "lon": -96.61527,
     "normalized": 0.07540704503608361
   }
 ]
