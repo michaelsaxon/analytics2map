@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 415,
-    "lastVisit": "2026-12-27T08:43:00",
+    "visitors": 416,
+    "lastVisit": "2026-12-27T13:55:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6560599135404775
+    "normalized": 0.6563211068461722
   },
   {
     "city": "Lompoc",
@@ -605,11 +605,11 @@
   {
     "city": null,
     "country": "Hong Kong",
-    "visitors": 187,
-    "lastVisit": "2026-12-27T02:29:00",
+    "visitors": 188,
+    "lastVisit": "2026-12-27T11:21:00",
     "lat": 22.27832,
     "lon": 114.17469,
-    "normalized": 0.5696566000602583
+    "normalized": 0.5702337205626454
   },
   {
     "city": "Recife",
@@ -13470,6 +13470,24 @@
     "lastVisit": "2026-12-27T06:30:00",
     "lat": 51.86434,
     "lon": 33.47283,
+    "normalized": 0.0754053743022369
+  },
+  {
+    "city": "Mexicali",
+    "country": "Mexico",
+    "visitors": 1,
+    "lastVisit": "2026-12-27T10:44:00",
+    "lat": 32.62781,
+    "lon": -115.45446,
+    "normalized": 0.0754053743022369
+  },
+  {
+    "city": "Hue",
+    "country": "Vietnam",
+    "visitors": 1,
+    "lastVisit": "2026-12-27T11:39:00",
+    "lat": 16.4619,
+    "lon": 107.59546,
     "normalized": 0.0754053743022369
   }
 ]
