@@ -14473,3 +14473,7 @@ timestamp	country	city	num_unique
 2026-12-27T11:21:00	Hong Kong		1
 2026-12-27T11:39:00	Vietnam	Hue	1
 2026-12-27T13:55:00	United States	San Jose	1
+2026-12-27T17:21:00	China	Sanya	1
+2026-12-27T17:22:00	China	Sanya	1
+2026-12-27T18:38:00	United States		1
+2026-12-27T19:01:00	United States		1
