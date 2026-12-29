@@ -38,11 +38,11 @@
   {
     "city": "Ashburn",
     "country": "United States",
-    "visitors": 197,
-    "lastVisit": "2026-12-23T11:50:00",
+    "visitors": 198,
+    "lastVisit": "2026-12-29T03:50:00",
     "lat": 41.74753,
     "lon": -87.71116,
-    "normalized": 0.5752562707046375
+    "normalized": 0.5758042805894316
   },
   {
     "city": "Ames",
@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 416,
-    "lastVisit": "2026-12-27T13:55:00",
+    "visitors": 417,
+    "lastVisit": "2026-12-29T01:26:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6562775027522962
+    "normalized": 0.6565380531333127
   },
   {
     "city": "Lompoc",
@@ -146,11 +146,11 @@
   {
     "city": "Chicago",
     "country": "United States",
-    "visitors": 129,
-    "lastVisit": "2026-12-11T14:22:00",
+    "visitors": 130,
+    "lastVisit": "2026-12-29T04:01:00",
     "lat": 41.85003,
     "lon": -87.65005,
-    "normalized": 0.5294890933538348
+    "normalized": 0.5303226585979713
   },
   {
     "city": "Stanford",
@@ -236,11 +236,11 @@
   {
     "city": null,
     "country": "Canada",
-    "visitors": 206,
-    "lastVisit": "2026-08-19T00:33:00",
+    "visitors": 207,
+    "lastVisit": "2026-12-29T01:12:00",
     "lat": 45.41117,
     "lon": -75.69812,
-    "normalized": 0.580091721527057
+    "normalized": 0.58061596221432
   },
   {
     "city": "Montreal",
@@ -848,11 +848,11 @@
   {
     "city": null,
     "country": "Singapore",
-    "visitors": 175,
-    "lastVisit": "2026-11-27T08:40:00",
+    "visitors": 177,
+    "lastVisit": "2026-12-29T04:01:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.5624438636437437
+    "normalized": 0.5636730262367576
   },
   {
     "city": null,
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1247,
-    "lastVisit": "2026-12-26T21:32:00",
+    "visitors": 1250,
+    "lastVisit": "2026-12-29T05:01:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7755230772078081
+    "normalized": 0.7757842531605679
   },
   {
     "city": "Sylhet",
@@ -3998,11 +3998,11 @@
   {
     "city": "Warsaw",
     "country": "Poland",
-    "visitors": 5,
-    "lastVisit": "2026-01-13T04:43:00",
+    "visitors": 6,
+    "lastVisit": "2026-12-29T04:01:00",
     "lat": 52.22977,
     "lon": 21.01178,
-    "normalized": 0.1949071149934881
+    "normalized": 0.21167558464324535
   },
   {
     "city": "Heiwajima",
@@ -4394,11 +4394,11 @@
   {
     "city": "Xi'an",
     "country": "China",
-    "visitors": 3,
-    "lastVisit": "2026-08-05T10:31:00",
+    "visitors": 4,
+    "lastVisit": "2026-12-29T05:01:00",
     "lat": 39.9075,
     "lon": 116.39723,
-    "normalized": 0.15080072917043297
+    "normalized": 0.17507422489516425
   },
   {
     "city": "Nanjing",
@@ -7814,11 +7814,11 @@
   {
     "city": "Santo Domingo",
     "country": "Dominican Republic",
-    "visitors": 2,
-    "lastVisit": "2025-12-07T05:31:00",
+    "visitors": 3,
+    "lastVisit": "2026-12-29T01:40:00",
     "lat": 18.47186,
     "lon": -69.89232,
-    "normalized": 0.11950675040827163
+    "normalized": 0.15080072917043297
   },
   {
     "city": "Apex",
@@ -7886,11 +7886,11 @@
   {
     "city": "Aspen",
     "country": "United States",
-    "visitors": 32,
-    "lastVisit": "2026-05-22T16:06:00",
+    "visitors": 33,
+    "lastVisit": "2026-12-29T04:01:00",
     "lat": 37.13054,
     "lon": -113.50829,
-    "normalized": 0.3803491557111494
+    "normalized": 0.3835965530440169
   },
   {
     "city": "Fulton",
@@ -8237,11 +8237,11 @@
   {
     "city": "Zhuhai",
     "country": "China",
-    "visitors": 4,
-    "lastVisit": "2026-09-19T01:08:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-29T03:02:00",
     "lat": 29.36937,
     "lon": 105.88323,
-    "normalized": 0.17507422489516425
+    "normalized": 0.1949071149934881
   },
   {
     "city": "Eastern Goleta Valley",
@@ -9155,11 +9155,11 @@
   {
     "city": "Kermanshah",
     "country": "Iran",
-    "visitors": 4,
-    "lastVisit": "2026-08-22T12:46:00",
+    "visitors": 5,
+    "lastVisit": "2026-12-29T05:27:00",
     "lat": 34.31417,
     "lon": 47.065,
-    "normalized": 0.17507422489516425
+    "normalized": 0.1949071149934881
   },
   {
     "city": "Halifax",
@@ -13115,11 +13115,11 @@
   {
     "city": "Suginami City",
     "country": "Japan",
-    "visitors": 1,
-    "lastVisit": "2026-12-04T09:55:00",
+    "visitors": 2,
+    "lastVisit": "2026-12-29T04:01:00",
     "lat": 35.6895,
     "lon": 139.69171,
-    "normalized": 0.07540036458521648
+    "normalized": 0.11950675040827163
   },
   {
     "city": "Bom Jesus do Itabapoana",
@@ -13214,11 +13214,11 @@
   {
     "city": "Puteaux",
     "country": "France",
-    "visitors": 11,
-    "lastVisit": "2026-12-28T02:55:00",
+    "visitors": 12,
+    "lastVisit": "2026-12-28T23:08:00",
     "lat": 48.88341,
     "lon": 2.23894,
-    "normalized": 0.2703074795787046
+    "normalized": 0.27901450387345406
   },
   {
     "city": "Kyiv",
@@ -13506,6 +13506,42 @@
     "lastVisit": "2026-12-28T22:01:00",
     "lat": 37.13054,
     "lon": -113.50829,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "El Talar",
+    "country": "Argentina",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T04:01:00",
+    "lat": -34.61315,
+    "lon": -58.37723,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "Haiphong",
+    "country": "Vietnam",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T04:01:00",
+    "lat": 20.86481,
+    "lon": 106.68345,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "Denton",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T04:01:00",
+    "lat": 33.21484,
+    "lon": -97.13307,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "Eccleshall",
+    "country": "United Kingdom",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T04:34:00",
+    "lat": 51.50853,
+    "lon": -0.12574,
     "normalized": 0.07540036458521648
   }
 ]
