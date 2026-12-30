@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 417,
-    "lastVisit": "2026-12-29T01:26:00",
+    "visitors": 418,
+    "lastVisit": "2026-12-29T12:50:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6565380531333127
+    "normalized": 0.6567979809321804
   },
   {
     "city": "Lompoc",
@@ -290,11 +290,11 @@
   {
     "city": null,
     "country": "China",
-    "visitors": 409,
-    "lastVisit": "2026-12-25T16:04:00",
+    "visitors": 410,
+    "lastVisit": "2026-12-29T18:23:00",
     "lat": 39.9075,
     "lon": 116.39723,
-    "normalized": 0.6544359639128418
+    "normalized": 0.6547009573010588
   },
   {
     "city": null,
@@ -308,11 +308,11 @@
   {
     "city": "London",
     "country": "United Kingdom",
-    "visitors": 46,
-    "lastVisit": "2026-11-23T08:09:00",
+    "visitors": 48,
+    "lastVisit": "2026-12-29T16:28:00",
     "lat": 51.50853,
     "lon": -0.12574,
-    "normalized": 0.4188180245374728
+    "normalized": 0.4233511692864907
   },
   {
     "city": "Berlin",
@@ -605,11 +605,11 @@
   {
     "city": null,
     "country": "Hong Kong",
-    "visitors": 188,
-    "lastVisit": "2026-12-27T11:21:00",
+    "visitors": 189,
+    "lastVisit": "2026-12-29T20:17:00",
     "lat": 22.27832,
     "lon": 114.17469,
-    "normalized": 0.5701958358680602
+    "normalized": 0.5707698727255992
   },
   {
     "city": "Recife",
@@ -1145,11 +1145,11 @@
   {
     "city": "Singapore",
     "country": "Singapore",
-    "visitors": 1250,
-    "lastVisit": "2026-12-29T05:01:00",
+    "visitors": 1251,
+    "lastVisit": "2026-12-29T14:27:00",
     "lat": 1.28967,
     "lon": 103.85007,
-    "normalized": 0.7757842531605679
+    "normalized": 0.7758711726474683
   },
   {
     "city": "Sylhet",
@@ -2954,11 +2954,11 @@
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
-    "visitors": 23,
-    "lastVisit": "2026-12-29T10:50:00",
+    "visitors": 24,
+    "lastVisit": "2026-12-29T14:35:00",
     "lat": 50.11552,
     "lon": 8.68417,
-    "normalized": 0.3457078441639211
+    "normalized": 0.3501484497903285
   },
   {
     "city": "Taito",
@@ -7202,11 +7202,11 @@
   {
     "city": "Waukesha",
     "country": "United States",
-    "visitors": 10,
-    "lastVisit": "2026-12-29T10:46:00",
+    "visitors": 11,
+    "lastVisit": "2026-12-29T20:00:00",
     "lat": 43.01168,
     "lon": -88.23148,
-    "normalized": 0.26084240530287783
+    "normalized": 0.2703074795787046
   },
   {
     "city": "Inhumas",
@@ -13178,11 +13178,11 @@
   {
     "city": "Mobile",
     "country": "United States",
-    "visitors": 6,
-    "lastVisit": "2026-12-28T15:43:00",
+    "visitors": 7,
+    "lastVisit": "2026-12-29T17:58:00",
     "lat": 30.69436,
     "lon": -88.04305,
-    "normalized": 0.21167558464324535
+    "normalized": 0.22620109375564942
   },
   {
     "city": "Bay Minette",
@@ -13551,6 +13551,15 @@
     "lastVisit": "2026-12-29T08:18:00",
     "lat": 35.75202,
     "lon": 139.51169,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "Sanibel",
+    "country": "United States",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T14:22:00",
+    "lat": 37.13054,
+    "lon": -113.50829,
     "normalized": 0.07540036458521648
   }
 ]
