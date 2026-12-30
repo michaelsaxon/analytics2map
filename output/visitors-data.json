@@ -2954,11 +2954,11 @@
   {
     "city": "Frankfurt am Main",
     "country": "Germany",
-    "visitors": 22,
-    "lastVisit": "2026-12-18T11:35:00",
+    "visitors": 23,
+    "lastVisit": "2026-12-29T10:50:00",
     "lat": 50.11552,
     "lon": 8.68417,
-    "normalized": 0.3410782207105138
+    "normalized": 0.3457078441639211
   },
   {
     "city": "Taito",
@@ -7202,11 +7202,11 @@
   {
     "city": "Waukesha",
     "country": "United States",
-    "visitors": 9,
-    "lastVisit": "2026-12-28T09:49:00",
+    "visitors": 10,
+    "lastVisit": "2026-12-29T10:46:00",
     "lat": 43.01168,
     "lon": -88.23148,
-    "normalized": 0.25047458948038076
+    "normalized": 0.26084240530287783
   },
   {
     "city": "Inhumas",
@@ -13542,6 +13542,15 @@
     "lastVisit": "2026-12-29T04:34:00",
     "lat": 51.50853,
     "lon": -0.12574,
+    "normalized": 0.07540036458521648
+  },
+  {
+    "city": "Higashikurume",
+    "country": "Japan",
+    "visitors": 1,
+    "lastVisit": "2026-12-29T08:18:00",
+    "lat": 35.75202,
+    "lon": 139.51169,
     "normalized": 0.07540036458521648
   }
 ]
