@@ -119,11 +119,11 @@
   {
     "city": "San Jose",
     "country": "United States",
-    "visitors": 426,
-    "lastVisit": "2027-01-01T01:02:00",
+    "visitors": 428,
+    "lastVisit": "2027-01-01T15:41:00",
     "lat": 37.33939,
     "lon": -121.89496,
-    "normalized": 0.6587824554732199
+    "normalized": 0.6592907166699402
   },
   {
     "city": "Lompoc",
@@ -299,11 +299,11 @@
   {
     "city": null,
     "country": "United Kingdom",
-    "visitors": 133,
-    "lastVisit": "2026-12-28T07:03:00",
+    "visitors": 134,
+    "lastVisit": "2027-01-01T14:26:00",
     "lat": 51.50853,
     "lon": -0.12574,
-    "normalized": 0.5327267610796229
+    "normalized": 0.5335354465757047
   },
   {
     "city": "London",
@@ -7202,11 +7202,11 @@
   {
     "city": "Waukesha",
     "country": "United States",
-    "visitors": 15,
-    "lastVisit": "2027-01-01T00:43:00",
+    "visitors": 16,
+    "lastVisit": "2027-01-01T10:32:00",
     "lat": 43.01168,
     "lon": -88.23148,
-    "normalized": 0.30156809330911405
+    "normalized": 0.3081620938769297
   },
   {
     "city": "Inhumas",
@@ -13178,11 +13178,11 @@
   {
     "city": "Mobile",
     "country": "United States",
-    "visitors": 10,
-    "lastVisit": "2027-01-01T06:07:00",
+    "visitors": 11,
+    "lastVisit": "2027-01-01T13:31:00",
     "lat": 30.69436,
     "lon": -88.04305,
-    "normalized": 0.260813549291428
+    "normalized": 0.27027757648178813
   },
   {
     "city": "Bay Minette",
